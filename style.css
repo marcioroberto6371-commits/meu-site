@@ -1,0 +1,514 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #0B3D91;
+    padding: 20px 0;
+    z-index: 999;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .1);
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h2 {
+    color: #fff;
+    font-size: 30px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .3s;
+}
+
+nav ul li a:hover {
+    color: #FFD700;
+}
+
+.btn-menu {
+    background: #FFD700;
+    color: #0e63d3;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.hero {
+    padding: 170px 0 100px;
+    background: linear-gradient(135deg, #0B3D91, #1565C0);
+    color: #fff;
+}
+
+.hero-botoes .btn-principal {
+    background-color: #25D366;
+    /* Verde chamativo (estilo conversão) */
+    color: #ffffff !important;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    margin-right: 12px;
+    transition: 0.3s;
+}
+
+.hero-botoes .btn-secundario {
+    background-color: transparent;
+    color: #ffffff !important;
+    border: 2px solid #ffffff;
+    /* Borda branca elegante */
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse por cima */
+.hero-botoes .btn-principal:hover {
+    background-color: #1eb856;
+}
+
+.hero-botoes .btn-secundario:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+section {
+    padding: 90px 0;
+}
+
+.titulo {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.titulo h2 {
+    font-size: 40px;
+    color: #0B3D91;
+    margin-bottom: 15px;
+}
+
+.titulo p {
+    font-size: 18px;
+    color: #666;
+}
+
+.sobre-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.sobre-texto h3 {
+    color: #1a55cc;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.sobre-texto p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.sobre-texto ul {
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+.sobre-texto li {
+    margin-bottom: 12px;
+}
+
+.sobre-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-box {
+    background: #0B3D91;
+    color: #fff;
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.info-box h3 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .08);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    color: #0B3D91;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #555;
+}
+
+.btn-card {
+    display: inline-block;
+    margin-top: 20px;
+    background: #FFD700;
+    color: #0B3D91;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.estatisticas {
+    background: #0B3D91;
+    color: #fff;
+}
+
+.estatisticas .container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    text-align: center;
+}
+
+.numero h2 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.numero p {
+    font-size: 18px;
+}
+
+.cta {
+    background: #FFD700;
+    text-align: center;
+}
+
+.cta h2 {
+    color: #0B3D91;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.cta p {
+    color: #333;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+#depoimentos {
+    background: #f8f9fc;
+}
+
+#depoimentos .card {
+    text-align: center;
+}
+
+#depoimentos h4 {
+    color: #0B3D91;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+#depoimentos span {
+    color: #777;
+    font-size: 14px;
+}
+
+#faq {
+    background: #ffffff;
+}
+
+.faq-item {
+    background: #fff;
+    border-left: 5px solid #0B3D91;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+}
+
+.faq-item h3 {
+    color: #0B3D91;
+    margin-bottom: 10px;
+}
+
+.faq-item p {
+    color: #555;
+}
+
+.diferenciais {
+    background: #eef4fb;
+}
+
+.contato-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contato-info h3 {
+    color: #0B3D91;
+    margin-bottom: 20px;
+}
+
+.contato-info p {
+    margin-bottom: 15px;
+}
+
+.contato-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contato-form input,
+.contato-form select,
+.contato-form textarea {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.contato-form textarea {
+    resize: vertical;
+}
+
+.contato-form button {
+    background: #0B3D91;
+    color: #fff;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.contato-form button:hover {
+    background: #08306f;
+}
+
+footer {
+    background: #0B3D91;
+    color: #fff;
+    padding: 60px 0 30px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.footer-grid h3 {
+    margin-bottom: 20
+}
+
+.link-whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 60px;
+    height: 60px;
+    /* Mesma largura e altura para ser um círculo perfeito */
+    background: #25D366;
+    border-radius: 50%;
+
+    /* Centraliza o ícone dentro da bolinha verde */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    z-index: 9999;
+    transition: .3s;
+}
+
+/* 2. Estilo da IMAGEM / ÍCONE dentro do botão */
+.link-whatsapp img {
+    width: 35px;
+    /* Tamanho da imagem DENTRO da bolinha */
+    height: auto;
+}
+
+.nav-contato {
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    padding: 6px 16px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.nav-contato:hover {
+    background-color: #ffffff;
+    color: #0056b3 !important;
+    /* Cor do seu fundo azul */
+}
+
+.hero-botoes {
+    margin-bottom: 30px;
+}
+
+.hero-imagem img {
+    border: 5px solid #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+footer a,
+.footer a {
+    color: #ffffff !important;
+    text-decoration: none;
+    transition: opacity 0.2s;
+}
+
+footer a:hover,
+.footer a:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+footer ul,
+.footer ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+footer a,
+.footer a {
+    color: #ffffff !important;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    /* Transição suave de cor */
+}
+
+footer a:hover,
+.footer a:hover {
+    color: #ffcc00 !important;
+    /* Cor viva (ex: amarelo/dourado). Se quiser vermelho, use #ff3333 */
+    text-decoration: underline;
+}
+
+.hero .sobre-grid {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 30px;
+    align-items: center;
+}
+
+/* Mantém sua borda de 5px, mas limita o tamanho da foto */
+.hero-imagem img {
+    width: 200%;
+    max-width: 450px;
+    /* <--- Isso impede que ela fique gigante! */
+    height: auto;
+    border: 5px solid #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    display: block;
+    margin: 0 auto;
+}
+
+/* Seção WhatsApp */
+.contato-whatsapp {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #f8f9fa;
+}
+
+.btn-whatsapp {
+    display: inline-block;
+    background-color: #25d366;
+    /* Verde Oficial do WhatsApp */
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 16px 32px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin: 20px 0;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-whatsapp:hover {
+    background-color: #128c7e;
+    transform: translateY(-3px);
+}
+
+.horario-atendimento {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.card,
+.info-box,
+.hero-texto {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.card.aparecer,
+.info-box.aparecer,
+.hero-texto.aparecer {
+    opacity: 1;
+    transform: translateY(0);
+}
