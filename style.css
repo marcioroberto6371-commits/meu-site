@@ -370,11 +370,10 @@ footer {
     right: 25px;
     width: 60px;
     height: 60px;
-    /* Mesma largura e altura para ser um círculo perfeito */
     background: #25D366;
     border-radius: 50%;
 
-    /* Centraliza o ícone dentro da bolinha verde */
+
     display: flex;
     justify-content: center;
     align-items: center;
@@ -384,10 +383,9 @@ footer {
     transition: .3s;
 }
 
-/* 2. Estilo da IMAGEM / ÍCONE dentro do botão */
 .link-whatsapp img {
     width: 35px;
-    /* Tamanho da imagem DENTRO da bolinha */
+
     height: auto;
 }
 
@@ -401,7 +399,7 @@ footer {
 .nav-contato:hover {
     background-color: #ffffff;
     color: #0056b3 !important;
-    /* Cor do seu fundo azul */
+
 }
 
 .hero-botoes {
@@ -454,7 +452,6 @@ footer a:hover,
     align-items: center;
 }
 
-/* Mantém sua borda de 5px, mas limita o tamanho da foto */
 .hero-imagem img {
     width: 200%;
     max-width: 450px;
@@ -512,3 +509,17 @@ footer a:hover,
     opacity: 1;
     transform: translateY(0);
 }
+
+select {
+    width: 100%;
+    /* Garante que fique da mesma largura dos outros */
+    border-radius: 8px;
+    /* Arredonda os cantos como os de cima */
+    border: 1px solid #ccc;
+    /* Borda suave em vez de preta */
+    background-color: #fff;
+    /* Ou a cor de fundo dos outros inputs */
+    padding: 12px;
+    /* Espaçamento interno para o texto não colar */
+    margin-bottom: 24px;
+    /* AFAS TA da faixa azul do rodapé */
